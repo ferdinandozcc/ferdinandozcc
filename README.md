@@ -4,7 +4,7 @@ I run delivery between technology and product. Most recently I ran the PMO at Pe
 
 This year I built the AI layer of a PMO in the open, with Claude Code as my pair programmer. My part is the design (what to measure, who decides what, what a person must approve), the data model, the acceptance tests and the review of every change.
 
-### Start here: a 5-minute tour for engineering leaders
+### Intro Tour
 
 The three repos are one system.
 
