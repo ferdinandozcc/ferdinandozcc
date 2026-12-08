@@ -2,7 +2,7 @@
 
 I run delivery between technology and product. Most recently I ran the PMO at Pearson for three and a half years, and before that I was chief of staff at Arbor, a fintech. The work I care about is making delivery data visible to the people who decide, so status stops being an opinion.
 
-This year I've been building the AI layer of a PMO in the open, with Claude Code as my pair programmer. My part is the design (what to measure, who decides what, what a person must approve), the data model, the acceptance tests and the review of every change.
+This year I built the AI layer of a PMO in the open, with Claude Code as my pair programmer. My part is the design (what to measure, who decides what, what a person must approve), the data model, the acceptance tests and the review of every change.
 
 ### Start here: a 5-minute tour for engineering leaders
 
