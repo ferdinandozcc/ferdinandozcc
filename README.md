@@ -17,6 +17,10 @@ I build the systems leaders use to run a business. Sometimes that's a PMO for a 
 - Every pilot gets a pass bar before it starts. If it doesn't pass, it doesn't scale, even when the result looks good.
 - Bad news travels early and comes with options.
 - Metrics describe teams and systems, never individuals.
+- Keep the finding that didn't hold. A headline that falls apart under a fair check goes into a failure log with what replaced it, and the smaller number is the one I defend.
+- Review my own work like a vendor's. A second model reads it cold, and a model from another vendor too; outside reviewers get the data dictionary, not the records. The one that caught my biggest mistake was the one that hadn't seen the work being built.
+- Measure what the model adds, and say when it adds nothing. Compare its choices with the written policy on the same cases; where it makes the same decisions, run without it.
+- A precision metric needs its coverage next to it. A rule that flags almost nothing can pass every quality gate.
 
 ### The PMO system: three repos, one loop
 
@@ -63,6 +67,8 @@ Written down as decision records, so they can be challenged:
 - Approval is a merge, so everything published has a reviewer and a timestamp ([ADR](https://github.com/ferdinandozcc/pmo-data-foundation/blob/main/docs/adr/0005-human-approval-is-a-merge.md)).
 - Delivery metrics describe teams and systems, never individuals ([ADR](https://github.com/ferdinandozcc/pmo-data-foundation/blob/main/docs/adr/0004-metrics-never-judge-individuals.md)).
 - A change ships only when lint, type checks, tests and the grounding check all pass in CI.
+- Costly permissions are earned on data the agent never saw, and kill gates are computed by code, not written in a slide.
+- The coding agent follows the same rules as the agents it builds. Each rule in its `CLAUDE.md` points at the test that enforces it, and a hook stops it from approving anything or editing the gates ([example](https://github.com/ferdinandozcc/bid-desk/blob/main/CLAUDE.md)).
 
 ### Elsewhere
 
