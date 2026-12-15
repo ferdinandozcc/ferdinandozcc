@@ -1,6 +1,6 @@
 ## Ferdinando Zanardi
 
-I build the systems leaders use to run a business. Sometimes that's a PMO for a product and engineering organisation, sometimes the operating rhythm around a CEO, sometimes the programme that takes AI from a licence everyone has to the way teams actually work. The goal is the same each time. Status comes from data instead of opinion, every decision has an owner and a date, customers hear about a slip before they find it, and teams spend their time on the work rather than on reporting it.
+I build the systems leaders use to run a business. Sometimes that's a PMO for a product and engineering organisation, sometimes the operating rhythm around the executive team, sometimes the programme that takes AI from a licence everyone has to the way teams actually work. The goal is the same each time. Status comes from data instead of opinion, every decision has an owner and a date, customers hear about a slip before they find it, and teams spend their time on the work rather than on reporting it.
 
 ### What I spend my time on
 
