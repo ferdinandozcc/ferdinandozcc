@@ -1,4 +1,4 @@
-## Ferdinando Zanardi
+## Ferdinando ZCC
 
 I build the systems leaders use to run a business. A PMO for product and engineering, the operating rhythm around an executive team, or the programme that turns AI licences into how teams actually work. In each case status comes from data, every decision has an owner and a date, and customers hear about a slip before they find it.
 
