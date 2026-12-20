@@ -2,6 +2,8 @@
 
 I build the systems leaders use to run a business. A PMO for product and engineering, the operating rhythm around an executive team, or the programme that turns AI licences into how teams actually work. In each case status comes from data, every decision has an owner and a date, and customers hear about a slip before they find it.
 
+**[Portfolio](https://ferdinandozcc.github.io/portfolio/)**, every piece on one page and as a PDF · [en español](https://ferdinandozcc.github.io/portfolio/es/)
+
 ### What I do
 
 - **Make delivery visible.** One source of truth that teams feed as part of their work, live for the people who decide.
@@ -56,17 +58,26 @@ The foundation computes the numbers, the agents draft and check, and the cockpit
 | Decision | Five actions with owners and due dates, overdue ones flagged first ([live](https://ferdinandozcc.github.io/pmo-data-foundation/#decisions)) |
 | Customers | A note to each affected customer, checked against the data and approved by the account owner ([notes](https://github.com/ferdinandozcc/pmo-data-foundation/tree/main/docs/customers)) |
 
+### Ready for a real team
+
+Two repos are built to run for a client, not only to demo. [pmo-data-foundation](https://github.com/ferdinandozcc/pmo-data-foundation) has a client file with success and stop criteria agreed up front, an operations ledger with one line per run, and a heartbeat that opens an issue and restarts the job if the morning run is missing. [contact-deflection-pilot](https://github.com/ferdinandozcc/contact-deflection-pilot) adds a shadow mode on a real support inbox. Personal data is removed before the model reads a ticket, every draft is judged against what the team actually did, nothing is sent, and one unsafe draft stops the run.
+
+I drilled both alarms on 20 December, before any client depended on them. The drills found two bugs in the restart, and both are fixed with a test and written up in the [runbook](https://github.com/ferdinandozcc/contact-deflection-pilot/blob/main/docs/production/RUNBOOK.md#drills).
+
 ### Repos
 
 | Repo | What it shows |
 |---|---|
 | [**pmo-data-foundation**](https://github.com/ferdinandozcc/pmo-data-foundation) · [live](https://ferdinandozcc.github.io/pmo-data-foundation/) | Live Jira in, forecasts and DORA out. Claude Code drafts the weekly steering pack, and merging it publishes to Confluence. |
-| [**Agents**](https://github.com/ferdinandozcc/Agents) | One tested loop for 111 agents, with cost per run. A prompt change can't merge if its evals regress. |
+| [**Agents**](https://github.com/ferdinandozcc/Agents) · [live](https://ferdinandozcc.github.io/Agents/) | One tested loop for 111 agents, with cost per run. A prompt change can't merge if its evals regress, and a copy of the input passes only 42% of the checks. |
+| [**contact-deflection-pilot**](https://github.com/ferdinandozcc/contact-deflection-pilot) · [live](https://ferdinandozcc.github.io/contact-deflection-pilot/) | An AI support agent judged against a bar set before it started. It resolved 50% of unseen tickets against 5% for rules, with zero unsafe answers, and still wasn't scaled because it missed the bar. |
 | [**product-ops-cockpit**](https://github.com/ferdinandozcc/product-ops-cockpit) · [live](https://ferdinandozcc.github.io/product-ops-cockpit/#crisis/stakeholders) | The weekly forum. What it decides, who owns each action, and which customer commitments a slip puts at risk. |
 | [**sow-to-delivery**](https://github.com/ferdinandozcc/sow-to-delivery) · [live](https://ferdinandozcc.github.io/sow-to-delivery/) | A fixed-fee programme from signed contract to go-live. Changes routed by who can decide them, and margin forecast every week. |
 | [**ceo-office-toolkit**](https://github.com/ferdinandozcc/ceo-office-toolkit) · [live](https://ferdinandozcc.github.io/ceo-office-toolkit/) | How a chief of staff runs a CEO's agenda. OKRs, meeting briefs, an investor update that can't quote a number not in the metrics, and acquisitions tracked against their 100-day plan. |
 | [**bid-desk**](https://github.com/ferdinandozcc/bid-desk) · [live](https://ferdinandozcc.github.io/bid-desk/) | A business case and working MVP for companies that bid for public contracts. Every requirement quoted with its page. |
 | [**circuito-adopcion-ia**](https://github.com/ferdinandozcc/circuito-adopcion-ia) · [live](https://ferdinandozcc.github.io/circuito-adopcion-ia/) | In Spanish. AI adoption across an agency group's teams, each leaving with a 90-day roadmap and pilots judged against a bar set beforehand. |
+
+More demos: [release-readiness-cockpit](https://ferdinandozcc.github.io/release-readiness-cockpit/) · [ai-use-case-portfolio](https://ferdinandozcc.github.io/ai-use-case-portfolio/) · [carf-implementation-desk](https://ferdinandozcc.github.io/carf-implementation-desk/) · [agile-delivery-cockpit](https://ferdinandozcc.github.io/agile-delivery-cockpit/)
 
 ### Elsewhere
 
