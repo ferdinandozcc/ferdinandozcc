@@ -19,7 +19,7 @@ Each team finds the use case that matters to it. Work the AI does for you and wo
 - [**Agents**](https://github.com/ferdinandozcc/Agents) · [live](https://ferdinandozcc.github.io/Agents/) A library of 111 written procedures a team can pick up for its own work, from a status report to reading a tender. Thirteen are graded by code on every change.
 - [**Batutina**](https://batutina.com) The same method for small firms in Spain and Latin America.
 
-### AI pilots, judged against a target set first
+### AI pilots vs internal and external benchmarks
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pilot-dark.svg"><img src="assets/pilot-light.svg" alt="The bar is set before any run and doesn't move afterwards. The agent is tried on unseen cases, code decides and the model only reads, the pilot is scaled, fixed or stopped by the bar, and then it runs in shadow mode with a client, where nothing is sent." width="100%"></picture>
 
