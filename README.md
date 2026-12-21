@@ -1,12 +1,32 @@
 <img src="assets/banner.svg" alt="Ferdinando ZCC. Delivery systems where status comes from data and a person decides." width="100%">
 
-I build the systems leaders use to run a business. A PMO for product and engineering, the operating rhythm around an executive team, or the programme that turns AI licences into how teams actually work. In each case status comes from data, every decision has an owner and a date, and customers hear about a slip before they find it.
+I build the systems leaders use to run a business. The programme that turns AI licences into how teams actually work, a PMO for product and engineering, or the operating rhythm around an executive team. In each case status comes from data, every decision has an owner and a date, and customers hear about a slip before they find it.
 
 **[Portfolio](https://ferdinandozcc.github.io/portfolio/)**, every piece on one page and as a PDF · [en español](https://ferdinandozcc.github.io/portfolio/es/)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="What I work with. Delivery and governance: Jira, Confluence, ServiceNow, Smartsheet, Power BI, SAFe and Scrum, Monte Carlo forecasting. AI: Claude Code, Anthropic API, MCP, evals with code graders, RAG, n8n. Engineering: Python, GitHub Actions, SQL, Git." width="100%"></picture>
 
 ## What I build
+
+### AI adoption, team by team
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/adoption-dark.svg"><img src="assets/adoption-light.svg" alt="A first conversation with each team, a use case scored by value and risk, a pilot against a bar set first, automating and augmenting measured apart because hours saved is only half of it, and then the next team." width="100%"></picture>
+
+Each team finds the use case that matters to it. Work the AI does for you and work it helps you do better are measured apart, because hours saved only describes the first.
+
+- [**circuito-adopcion-ia**](https://github.com/ferdinandozcc/circuito-adopcion-ia) · [live](https://ferdinandozcc.github.io/circuito-adopcion-ia/) The demo is in Spanish and the README is also in English. AI adoption across an agency group's teams, each leaving with a 90-day roadmap and pilots judged against a bar set beforehand.
+- [**ai-use-case-portfolio**](https://github.com/ferdinandozcc/ai-use-case-portfolio) · [live](https://ferdinandozcc.github.io/ai-use-case-portfolio/) One shared portfolio of AI use cases for a group in several countries, scored the same way everywhere, with EU AI Act risk tiers.
+- [**Agents**](https://github.com/ferdinandozcc/Agents) · [live](https://ferdinandozcc.github.io/Agents/) A library of 111 written procedures a team can pick up for its own work, from a status report to reading a tender. Thirteen are graded by code on every change.
+- [**Batutina**](https://batutina.com) The same method for small firms in Spain and Latin America.
+
+### AI pilots, judged against a target set first
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/pilot-dark.svg"><img src="assets/pilot-light.svg" alt="The bar is set before any run and doesn't move afterwards. The agent is tried on unseen cases, code decides and the model only reads, the pilot is scaled, fixed or stopped by the bar, and then it runs in shadow mode with a client, where nothing is sent." width="100%"></picture>
+
+An AI pilot is judged against a bar agreed before it starts, on cases it has never seen. Code decides anything that costs money, and the model only reads.
+
+- [**contact-deflection-pilot**](https://github.com/ferdinandozcc/contact-deflection-pilot) · [live](https://ferdinandozcc.github.io/contact-deflection-pilot/) An AI support agent that resolved 50% of unseen tickets against 5% for rules, with zero unsafe answers, and still wasn't scaled because it missed the bar.
+- [**Agents**](https://github.com/ferdinandozcc/Agents) · [live](https://ferdinandozcc.github.io/Agents/) Thirteen agents graded by plain code on every change. A copy of the input passes only 41% of the checks, and the live runs are shown as recorded, misses included.
 
 ### The PMO system
 
@@ -29,25 +49,6 @@ The foundation computes the numbers, the agents draft and check, and the cockpit
 | Customers | A note to each affected customer, checked against the data and approved by the account owner ([notes](https://github.com/ferdinandozcc/pmo-data-foundation/tree/main/docs/customers)) |
 
 </details>
-
-### A pilot against a bar
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/pilot-dark.svg"><img src="assets/pilot-light.svg" alt="The bar is set before any run and doesn't move afterwards. The agent is tried on unseen cases, code decides and the model only reads, the pilot is scaled, fixed or stopped by the bar, and then it runs in shadow mode with a client, where nothing is sent." width="100%"></picture>
-
-An AI pilot is judged against a bar agreed before it starts, on cases it has never seen. Code decides anything that costs money, and the model only reads.
-
-- [**contact-deflection-pilot**](https://github.com/ferdinandozcc/contact-deflection-pilot) · [live](https://ferdinandozcc.github.io/contact-deflection-pilot/) An AI support agent that resolved 50% of unseen tickets against 5% for rules, with zero unsafe answers, and still wasn't scaled because it missed the bar.
-- [**Agents**](https://github.com/ferdinandozcc/Agents) · [live](https://ferdinandozcc.github.io/Agents/) Thirteen agents graded by plain code on every change. A copy of the input passes only 42% of the checks, and the live runs are shown as recorded, misses included.
-
-### AI adoption, team by team
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/adoption-dark.svg"><img src="assets/adoption-light.svg" alt="A first conversation with each team, a use case scored by value and risk, a pilot against a bar set first, automating and augmenting measured apart because hours saved is only half of it, and then the next team." width="100%"></picture>
-
-Each team finds the use case that matters to it. Work the AI does for you and work it helps you do better are measured apart, because hours saved only describes the first.
-
-- [**circuito-adopcion-ia**](https://github.com/ferdinandozcc/circuito-adopcion-ia) · [live](https://ferdinandozcc.github.io/circuito-adopcion-ia/) In Spanish. AI adoption across an agency group's teams, each leaving with a 90-day roadmap and pilots judged against a bar set beforehand.
-- [**ai-use-case-portfolio**](https://github.com/ferdinandozcc/ai-use-case-portfolio) · [live](https://ferdinandozcc.github.io/ai-use-case-portfolio/) One shared portfolio of AI use cases for a group in several countries, scored the same way everywhere, with EU AI Act risk tiers.
-- [**Batutina**](https://batutina.com) The same method for small firms in Spain and Latin America.
 
 ### From a signed contract to go-live
 

@@ -124,7 +124,7 @@ DIAGRAMS = {
         "badge": (2, "A person approves by merging"),
     },
     "pilot": {
-        "title": "A pilot against a bar",
+        "title": "AI pilots, judged against a target set first",
         "boxes": [("Bar set first", "before any run"), ("Unseen cases", "held out from tuning"), ("Code decides", "the model only reads"),
                   ("Scale, fix or stop", "by the bar, not by feel"), ("Shadow mode", "nothing is sent")],
         "badge": (0, "The bar doesn't move afterwards"),
