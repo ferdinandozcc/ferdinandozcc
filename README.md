@@ -79,6 +79,20 @@ Each rule is enforced in code or written down as a decision record, so it can be
 - **Permissions are earned.** An agent gets a costly action only after it proves itself on data it never saw.
 - **The coding agent follows the same rules.** Each rule in its `CLAUDE.md` points at the test that enforces it, and a hook stops it from approving anything ([example](https://github.com/ferdinandozcc/bid-desk/blob/main/CLAUDE.md)).
 
+### Three questions every agent repo answers with tests
+
+What can it touch, who is watching it, and how do we stop it. Each repo answers with the names of its own tests, and its README shows them. A cell here is a count of those tests, taken from the file each repo publishes. Where a repo has no test for a question, the cell says so.
+
+<!-- strips:start -->
+| Repo | What can it touch? | Who is watching it? | How do we stop it? |
+|---|---|---|---|
+| [Agents](https://github.com/ferdinandozcc/Agents) | [5 tests](https://github.com/ferdinandozcc/Agents#readme) | [6 tests](https://github.com/ferdinandozcc/Agents#readme) | [5 tests](https://github.com/ferdinandozcc/Agents#readme) |
+| [pmo-data-foundation](https://github.com/ferdinandozcc/pmo-data-foundation) | [4 tests](https://github.com/ferdinandozcc/pmo-data-foundation#readme) | [4 tests](https://github.com/ferdinandozcc/pmo-data-foundation#readme) | [1 test](https://github.com/ferdinandozcc/pmo-data-foundation#readme) |
+| [contact-deflection-pilot](https://github.com/ferdinandozcc/contact-deflection-pilot) | [4 tests](https://github.com/ferdinandozcc/contact-deflection-pilot#readme) | [4 tests](https://github.com/ferdinandozcc/contact-deflection-pilot#readme) | [3 tests](https://github.com/ferdinandozcc/contact-deflection-pilot#readme) |
+| [carf-implementation-desk](https://github.com/ferdinandozcc/carf-implementation-desk) | [3 tests](https://github.com/ferdinandozcc/carf-implementation-desk#readme) | [4 tests](https://github.com/ferdinandozcc/carf-implementation-desk#readme) | not covered yet |
+| [circuito-adopcion-ia](https://github.com/ferdinandozcc/circuito-adopcion-ia) | [4 tests](https://github.com/ferdinandozcc/circuito-adopcion-ia#readme) | [4 tests](https://github.com/ferdinandozcc/circuito-adopcion-ia#readme) | [2 tests](https://github.com/ferdinandozcc/circuito-adopcion-ia#readme) |
+<!-- strips:end -->
+
 <details><summary><b>What I do</b></summary>
 
 - **Make delivery visible.** One source of truth that teams feed as part of their work, live for the people who decide.
