@@ -14,3 +14,5 @@ jobs:
       - run: pip install -r tools/requirements.txt
       - name: The images in assets/ are the ones the script draws
         run: python tools/draw.py --check
+      - name: The three-question row is what the copied strip files say
+        run: python tools/strips.py --check
