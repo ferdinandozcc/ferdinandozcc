@@ -36,22 +36,24 @@ def refresh() -> None:
         (COPIES / f"{repo}.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def cell(tests: list[dict[str, str]], repo: str) -> str:
+def cell(tests: list[dict[str, str]], repo: str, path: str) -> str:
+    """The count, linked to the picture in that repo that names each of those tests and its file."""
     if not tests:
         return NOT_COVERED
     n = len(tests)
-    return f"[{n} test{'s' if n != 1 else ''}](https://github.com/{OWNER}/{repo}#readme)"
+    picture = path.replace("strip.json", "strip-light.svg")
+    return f"[{n} test{'s' if n != 1 else ''}](https://github.com/{OWNER}/{repo}/blob/main/{picture})"
 
 
 def table() -> str:
     lines = ["| Repo | " + " | ".join(q for _, q in KEYS) + " |", "|---|---|---|---|"]
-    for repo, _ in REPOS:
+    for repo, path in REPOS:
         strip = json.loads((COPIES / f"{repo}.json").read_text(encoding="utf-8"))
         found = {q["key"]: q["tests"] for q in strip["questions"]}
         missing = [k for k, _ in KEYS if k not in found]
         if missing:
             raise SystemExit(f"strips/{repo}.json has no answer, not even an empty one, for: {', '.join(missing)}")
-        lines.append(f"| [{repo}](https://github.com/{OWNER}/{repo}) | " + " | ".join(cell(found[k], repo) for k, _ in KEYS) + " |")
+        lines.append(f"| [{repo}](https://github.com/{OWNER}/{repo}) | " + " | ".join(cell(found[k], repo, path) for k, _ in KEYS) + " |")
     return "\n".join(lines)
 
 

@@ -81,16 +81,16 @@ Each rule is enforced in code or written down as a decision record, so it can be
 
 ### Three questions every agent repo answers with tests
 
-What can it touch, who is watching it, and how do we stop it. Each repo answers with the names of its own tests, and its README shows them. A cell here is a count of those tests, taken from the file each repo publishes. Where a repo has no test for a question, the cell says so.
+What can it touch, who is watching it, and how do we stop it. Each repo answers with the names of its own tests, and its README shows them. A cell here is a count of those tests, taken from the file each repo publishes, and it opens the picture that names each test and the file it is in. Where a repo has no test for a question, the cell says so.
 
 <!-- strips:start -->
 | Repo | What can it touch? | Who is watching it? | How do we stop it? |
 |---|---|---|---|
-| [Agents](https://github.com/ferdinandozcc/Agents) | [5 tests](https://github.com/ferdinandozcc/Agents#readme) | [6 tests](https://github.com/ferdinandozcc/Agents#readme) | [5 tests](https://github.com/ferdinandozcc/Agents#readme) |
-| [pmo-data-foundation](https://github.com/ferdinandozcc/pmo-data-foundation) | [4 tests](https://github.com/ferdinandozcc/pmo-data-foundation#readme) | [4 tests](https://github.com/ferdinandozcc/pmo-data-foundation#readme) | [1 test](https://github.com/ferdinandozcc/pmo-data-foundation#readme) |
-| [contact-deflection-pilot](https://github.com/ferdinandozcc/contact-deflection-pilot) | [4 tests](https://github.com/ferdinandozcc/contact-deflection-pilot#readme) | [4 tests](https://github.com/ferdinandozcc/contact-deflection-pilot#readme) | [3 tests](https://github.com/ferdinandozcc/contact-deflection-pilot#readme) |
-| [carf-implementation-desk](https://github.com/ferdinandozcc/carf-implementation-desk) | [3 tests](https://github.com/ferdinandozcc/carf-implementation-desk#readme) | [4 tests](https://github.com/ferdinandozcc/carf-implementation-desk#readme) | not covered yet |
-| [circuito-adopcion-ia](https://github.com/ferdinandozcc/circuito-adopcion-ia) | [4 tests](https://github.com/ferdinandozcc/circuito-adopcion-ia#readme) | [4 tests](https://github.com/ferdinandozcc/circuito-adopcion-ia#readme) | [2 tests](https://github.com/ferdinandozcc/circuito-adopcion-ia#readme) |
+| [Agents](https://github.com/ferdinandozcc/Agents) | [5 tests](https://github.com/ferdinandozcc/Agents/blob/main/docs/readme/strip-light.svg) | [6 tests](https://github.com/ferdinandozcc/Agents/blob/main/docs/readme/strip-light.svg) | [5 tests](https://github.com/ferdinandozcc/Agents/blob/main/docs/readme/strip-light.svg) |
+| [pmo-data-foundation](https://github.com/ferdinandozcc/pmo-data-foundation) | [4 tests](https://github.com/ferdinandozcc/pmo-data-foundation/blob/main/docs/readme/strip-light.svg) | [4 tests](https://github.com/ferdinandozcc/pmo-data-foundation/blob/main/docs/readme/strip-light.svg) | [1 test](https://github.com/ferdinandozcc/pmo-data-foundation/blob/main/docs/readme/strip-light.svg) |
+| [contact-deflection-pilot](https://github.com/ferdinandozcc/contact-deflection-pilot) | [4 tests](https://github.com/ferdinandozcc/contact-deflection-pilot/blob/main/docs/readme/strip-light.svg) | [4 tests](https://github.com/ferdinandozcc/contact-deflection-pilot/blob/main/docs/readme/strip-light.svg) | [3 tests](https://github.com/ferdinandozcc/contact-deflection-pilot/blob/main/docs/readme/strip-light.svg) |
+| [carf-implementation-desk](https://github.com/ferdinandozcc/carf-implementation-desk) | [3 tests](https://github.com/ferdinandozcc/carf-implementation-desk/blob/main/docs/readme/strip-light.svg) | [4 tests](https://github.com/ferdinandozcc/carf-implementation-desk/blob/main/docs/readme/strip-light.svg) | not covered yet |
+| [circuito-adopcion-ia](https://github.com/ferdinandozcc/circuito-adopcion-ia) | [4 tests](https://github.com/ferdinandozcc/circuito-adopcion-ia/blob/main/leeme/strip-light.svg) | [4 tests](https://github.com/ferdinandozcc/circuito-adopcion-ia/blob/main/leeme/strip-light.svg) | [2 tests](https://github.com/ferdinandozcc/circuito-adopcion-ia/blob/main/leeme/strip-light.svg) |
 <!-- strips:end -->
 
 <details><summary><b>What I do</b></summary>
