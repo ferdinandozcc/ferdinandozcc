@@ -26,7 +26,8 @@ Each team finds the use case that matters to it. Work the AI does for you and wo
 An AI pilot is judged against a bar agreed before it starts, on cases it has never seen. Code decides anything that costs money, and the model only reads.
 
 - [**contact-deflection-pilot**](https://github.com/ferdinandozcc/contact-deflection-pilot) · [live](https://ferdinandozcc.github.io/contact-deflection-pilot/) An AI support agent that resolved 50% of unseen tickets against 5% for rules, with zero unsafe answers, and still wasn't scaled because it missed the bar.
-- [**Agents**](https://github.com/ferdinandozcc/Agents) · [live](https://ferdinandozcc.github.io/Agents/) Thirteen agents graded by plain code on every change. A copy of the input passes only 41% of the checks, and the live runs are shown as recorded, misses included.
+- [**Agents**](https://github.com/ferdinandozcc/Agents) · [live](https://ferdinandozcc.github.io/Agents/) Fourteen agents graded by plain code on every change. A copy of the input passes only 46% of the checks, and the live runs are shown as recorded, misses included.
+- [**overruled**](https://github.com/ferdinandozcc/overruled) · [results](https://github.com/ferdinandozcc/overruled/blob/main/RESULTS.md) A public test of the checks themselves. 38 small cases show where a check that stops invented figures fails right answers or passes wrong ones. My own check is the first entry, next to two open tools, and no check caught a right number given to the wrong owner.
 
 ### The PMO system
 
