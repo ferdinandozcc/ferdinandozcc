@@ -16,7 +16,7 @@ Each team finds the use case that matters to it. Work the AI does for you and wo
 
 - [**circuito-adopcion-ia**](https://github.com/ferdinandozcc/circuito-adopcion-ia) · [live](https://ferdinandozcc.github.io/circuito-adopcion-ia/) The demo is in Spanish and the README is also in English. AI adoption across an agency group's teams, each leaving with a 90-day roadmap and pilots judged against a bar set beforehand.
 - [**ai-use-case-portfolio**](https://github.com/ferdinandozcc/ai-use-case-portfolio) · [live](https://ferdinandozcc.github.io/ai-use-case-portfolio/) One shared portfolio of AI use cases for a group in several countries, scored the same way everywhere, with EU AI Act risk tiers.
-- [**Agents**](https://github.com/ferdinandozcc/Agents) · [live](https://ferdinandozcc.github.io/Agents/) A library of 111 written procedures a team can pick up for its own work, from a status report to reading a tender. Thirteen are graded by code on every change.
+- [**Agents**](https://github.com/ferdinandozcc/Agents) · [live](https://ferdinandozcc.github.io/Agents/) A library of 111 written procedures a team can pick up for its own work, from a status report to reading a tender. Fourteen are graded by code on every change.
 - [**Batutina**](https://batutina.com) The same method for small firms in Spain and Latin America.
 
 ### AI pilots vs internal and external benchmarks
@@ -27,7 +27,7 @@ An AI pilot is judged against a bar agreed before it starts, on cases it has nev
 
 - [**contact-deflection-pilot**](https://github.com/ferdinandozcc/contact-deflection-pilot) · [live](https://ferdinandozcc.github.io/contact-deflection-pilot/) An AI support agent that resolved 50% of unseen tickets against 5% for rules, with zero unsafe answers, and still wasn't scaled because it missed the bar.
 - [**Agents**](https://github.com/ferdinandozcc/Agents) · [live](https://ferdinandozcc.github.io/Agents/) Fourteen agents graded by plain code on every change. A copy of the input passes only 46% of the checks, and the live runs are shown as recorded, misses included.
-- [**overruled**](https://github.com/ferdinandozcc/overruled) · [results](https://github.com/ferdinandozcc/overruled/blob/main/RESULTS.md) A public test of the checks themselves. 38 small cases show where a check that stops invented figures fails right answers or passes wrong ones. My own check is the first entry, next to two open tools, and no check caught a right number given to the wrong owner.
+- [**overruled**](https://github.com/ferdinandozcc/overruled) · [live](https://ferdinandozcc.github.io/overruled/) · [results](https://github.com/ferdinandozcc/overruled/blob/main/RESULTS.md) A public test of the checks themselves. 38 small cases show where a check that stops invented figures fails right answers or passes wrong ones. On the live page you make the call on a case, then see what each check did. My own check is the first entry, next to two open tools, and no check caught a right number given to the wrong owner.
 
 ### The PMO system
 
@@ -73,7 +73,7 @@ I drilled both alarms on 20 December, before any client depended on them. The dr
 
 Each rule is enforced in code or written down as a decision record, so it can be challenged.
 
-- **AI writes sentences, code computes numbers.** A draft that quotes a figure not in the data never reaches a reader ([ADR](https://github.com/ferdinandozcc/pmo-data-foundation/blob/main/docs/adr/0002-grounding-check-before-a-human-reads.md)).
+- **AI writes sentences, code computes numbers.** A draft that quotes a figure not in the data never reaches a reader ([ADR](https://github.com/ferdinandozcc/pmo-data-foundation/blob/main/docs/adr/0002-grounding-check-before-a-human-reads.md)). One such check, the number reader in Agents, is tested in public with its misses shown ([overruled](https://github.com/ferdinandozcc/overruled)).
 - **A person approves, by merging.** Everything published has a reviewer and a timestamp ([ADR](https://github.com/ferdinandozcc/pmo-data-foundation/blob/main/docs/adr/0005-human-approval-is-a-merge.md)).
 - **Metrics describe teams and systems, never individuals** ([ADR](https://github.com/ferdinandozcc/pmo-data-foundation/blob/main/docs/adr/0004-metrics-never-judge-individuals.md)).
 - **Nothing ships until CI passes.** Lint, type checks, tests and the number check.
